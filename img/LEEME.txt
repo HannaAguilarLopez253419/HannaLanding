@@ -1,0 +1,17 @@
+Coloca aqui tus imagenes con EXACTAMENTE estos nombres:
+
+hanna-anime.png           -> ilustracion anime (seccion inicio)
+hanna-foto.png            -> tu foto (acerca de mi)
+javascript.png            -> logo JavaScript
+c.png                     -> logo C
+cpp.png                   -> logo C++
+java.png                  -> logo Java
+kotlin.png                -> logo Kotlin
+proyecto-funush.png       -> captura de Funush
+proyecto-minicatalogo.png -> captura de Minicatalogo
+proyecto-calculadora.png  -> captura de Calculadora de viajes
+figma-1.png               -> prototipo Figma 1
+figma-2.png               -> prototipo Figma 2
+figma-3.png               -> prototipo Figma 3
+
+Si tus archivos tienen otro nombre o extension (.jpg, .webp), cambia la ruta en html/index.html.
