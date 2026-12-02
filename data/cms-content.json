@@ -7,52 +7,6 @@
   },
   "publications": [
     {
-      "id": "doc-da4b280019b8",
-      "slug": "ejemplo",
-      "title": "Calculo vectoriañ",
-      "summary": "hefhfwehiwfehiucdbiwbhbhwbhhbcbdbbjhchfhdjiabvbweuiyfcwbwsfc",
-      "canvas_blocks": [
-        {
-          "block_id": null,
-          "block_type": "HEADING",
-          "order_index": 0,
-          "content_payload": {
-            "level": 2,
-            "text": "oli"
-          },
-          "style_config": null
-        },
-        {
-          "block_id": null,
-          "block_type": "PARAGRAPH",
-          "order_index": 1,
-          "content_payload": {
-            "text": "cjcjwajcjdsjnvdsjnivfsjnivnjvfnjkvfdnjivsjnivdsnjkvf hj\njibvdfnjivfjnivdfbhifdniuivdsjvdfjnvdfjivfnijvdfjni\nunicsdnjvdfsnjvjkndfn"
-          },
-          "style_config": null
-        },
-        {
-          "block_id": null,
-          "block_type": "IMAGE",
-          "order_index": 2,
-          "content_payload": {
-            "url": "https://hannaaguilarlopez253419.github.io/HannaLanding/img/Ejercicio2-67f1a8c5.jpg",
-            "caption": ""
-          },
-          "style_config": null
-        }
-      ],
-      "metadata_values": {
-        "theme": "cosmo",
-        "toc": false,
-        "author": "hann",
-        "category": "",
-        "cover_image": "https://hannaaguilarlopez253419.github.io/HannaLanding/img/Ejercicio2-67f1a8c5.jpg",
-        "tags": []
-      },
-      "published_at": "2026-12-02T23:31:39.822877+00:00"
-    },
-    {
       "id": "doc-93a8d1f42106",
       "slug": "kotlin",
       "title": "Kotlin",
