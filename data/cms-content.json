@@ -5,62 +5,7 @@
     "site_type": "LANDING_PAGE",
     "pages_url": "https://hannaaguilarlopez253419.github.io/HannaLanding/"
   },
-  "publications": [
-    {
-      "id": "doc-93a8d1f42106",
-      "slug": "kotlin",
-      "title": "Kotlin",
-      "summary": "bienvenidos a este pequeño espacio",
-      "canvas_blocks": [
-        {
-          "block_id": null,
-          "block_type": "PARAGRAPH",
-          "order_index": 0,
-          "content_payload": {
-            "text": "El dia de hoy se explicara hacerca del lenguaje de kotlin el cual nos ayudara muchisimo\n"
-          },
-          "style_config": null
-        },
-        {
-          "block_id": null,
-          "block_type": "HEADING",
-          "order_index": 1,
-          "content_payload": {
-            "level": 2,
-            "text": "Activity"
-          },
-          "style_config": null
-        },
-        {
-          "block_id": null,
-          "block_type": "PARAGRAPH",
-          "order_index": 2,
-          "content_payload": {
-            "text": "Tu sabes que es un activity y por que muchas de las aplicaciones son las que lo usan, bueno es una gran idea, pero ns es que tu piensas u"
-          },
-          "style_config": null
-        },
-        {
-          "block_id": null,
-          "block_type": "PARAGRAPH",
-          "order_index": 3,
-          "content_payload": {
-            "text": ""
-          },
-          "style_config": null
-        }
-      ],
-      "metadata_values": {
-        "theme": "cosmo",
-        "toc": false,
-        "author": "hann",
-        "category": "",
-        "cover_image": "",
-        "tags": []
-      },
-      "published_at": "2026-12-02T23:18:33.662727+00:00"
-    }
-  ],
+  "publications": [],
   "media": [
     {
       "id": "med-e203050818db",
