@@ -5,7 +5,88 @@
     "site_type": "LANDING_PAGE",
     "pages_url": "https://hannaaguilarlopez253419.github.io/HannaLanding/"
   },
-  "publications": [],
+  "publications": [
+    {
+      "id": "doc-c7d7f4ce36d9",
+      "slug": "landing-secciones",
+      "title": "Contenido de Landing",
+      "summary": "SOY HANNA, ESTUDIANTE DE DESARROLLO DE SOFTWARE CON UNA GRAN CURIOSIDAD POR EL MUNDO DE LA TECNOLOGIA. ACTUALMENTE ESTOY ENFOCADA EN MEJORAR",
+      "canvas_blocks": [
+        {
+          "block_id": null,
+          "block_type": "SECTION",
+          "order_index": 0,
+          "content_payload": {
+            "title": "Acerca de mí",
+            "text": "SOY HANNA, ESTUDIANTE DE DESARROLLO DE SOFTWARE CON UNA GRAN CURIOSIDAD POR EL MUNDO DE LA TECNOLOGIA. ACTUALMENTE ESTOY ENFOCADA EN MEJORAR MIS HABILIDADES EN HTML, CSS Y JAVASCRIPT."
+          },
+          "style_config": null
+        }
+      ],
+      "metadata_values": {
+        "landing_sections": {
+          "about": "SOY HANNA, ESTUDIANTE DE DESARROLLO DE SOFTWARE CON UNA GRAN CURIOSIDAD POR EL MUNDO DE LA TECNOLOGIA. ACTUALMENTE ESTOY ENFOCADA EN MEJORAR MIS HABILIDADES EN HTML, CSS Y JAVASCRIPT.",
+          "languages": [
+            {
+              "name": "JAVASCRIPT",
+              "image": "../img/js.png"
+            },
+            {
+              "name": "C",
+              "image": "../img/c.png"
+            },
+            {
+              "name": "C++",
+              "image": "../img/c++.png"
+            },
+            {
+              "name": "JAVA",
+              "image": "../img/java.png"
+            },
+            {
+              "name": "KOTLIN",
+              "image": "../img/ko.png"
+            }
+          ],
+          "projects": [
+            {
+              "title": "FUNUSH",
+              "description": "APLICACION WEB ENFOCADO PARA EL APRENDIZAJE DE NIÑOS.",
+              "image": "../img/funlish.png",
+              "url": "https://funlish-frontend.vercel.app/login"
+            },
+            {
+              "title": "MINICATALOGO",
+              "description": "PROYECTO PARA MOSTRAR LOS DIFERENTES PRODUCTOS DE VARIAS TIENDAS.",
+              "image": "../img/mini.png",
+              "url": "https://minicatalago.vercel.app/"
+            },
+            {
+              "title": "CALCULADORA DE VIAJES",
+              "description": "APLICACION PARA CALCULAR DIFERENTES ASPECTOS EN UN VIAJE.",
+              "image": "../img/calculadora.jpg",
+              "url": "#"
+            }
+          ],
+          "figma": [
+            {
+              "alt": "Prototipo Figma 1",
+              "image": "../img/1.png"
+            },
+            {
+              "alt": "Prototipo Figma 2",
+              "image": "../img/2.png"
+            },
+            {
+              "alt": "Prototipo Figma 3",
+              "image": "../img/3.png"
+            }
+          ]
+        }
+      },
+      "published_at": "2026-12-03T17:25:56.277843+00:00"
+    }
+  ],
   "media": [
     {
       "id": "med-e203050818db",
